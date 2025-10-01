@@ -1,0 +1,30 @@
+{
+
+    "pairs": [
+        {
+            "id": 0,
+            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/card1.png",
+            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson2/audio1.mp3"
+        },
+        {
+            "id": 1,
+            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/card2.png",
+            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson2/audio2.mp3"
+        },
+        {
+            "id": 2,
+            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/card3.png",
+            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson2/audio3.mp3"
+        },
+        {
+            "id": 3,
+            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/card4.png",
+            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson2/audio4.mp3"
+        },
+        {
+            "id": 4,
+            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/card5.png",
+            "audioUrl": "https://tucao-ila.github.io/word-memory-2/lesson2/audio5.mp3"
+        }
+    ]
+}
