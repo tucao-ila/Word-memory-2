@@ -1,30 +1,29 @@
 {
-
     "pairs": [
         {
             "id": 0,
-            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/card1.png",
-            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson1/audio1.mp3"
+            "imageUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/card1.png",
+            "audioUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/audio1.mp3"
         },
         {
             "id": 1,
-            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/card2.png",
-            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson1/audio2.mp3"
+            "imageUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/card2.png",
+            "audioUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/audio2.mp3"
         },
         {
             "id": 2,
-            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/card3.png",
-            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson1/audio3.mp3"
+            "imageUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/card3.png",
+            "audioUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/audio3.mp3"
         },
         {
             "id": 3,
-            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/card4.png",
-            "audioUrl": "https://tucao-ila.github.io/word-memory/lesson1/audio4.mp3"
+            "imageUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/card4.png",
+            "audioUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/audio4.mp3"
         },
         {
             "id": 4,
-            "imageUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/card5.png",
-            "audioUrl": "https://tucao-ila.github.io/word-memory-2/lesson1/audio5.mp3"
+            "imageUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/card5.png",
+            "audioUrl": "https://tucao-ila.github.io/Word-memory-2/lesson1/audio5.mp3"
         }
     ]
 }
